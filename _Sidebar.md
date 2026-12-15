@@ -1,0 +1,17 @@
+**[Arqueo](Home)**
+
+- [Philosophy](Philosophy)
+- [Architecture](Architecture)
+- [Plugins overview](Plugins)
+- [Getting started](Plugins-Getting-Started)
+- [Cookbook](Plugins-Cookbook)
+- [Examples](Plugins-Examples)
+- [API reference](Plugins-Api-Reference)
+- [Statement parsers](Plugins-Parsers)
+- [Colour themes](Plugins-Themes)
+- [Actions and shortcuts](Plugins-Actions-And-Shortcuts)
+- [Views](Plugins-Views)
+- [Testing and debugging](Plugins-Testing-And-Debugging)
+- [Troubleshooting](Plugins-Troubleshooting)
+- [Publishing](Plugins-Publishing)
+- [Security and approval](Plugins-Security)
