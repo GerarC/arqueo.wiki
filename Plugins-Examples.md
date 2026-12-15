@@ -18,7 +18,7 @@ they never end up in the installer.
 # plugins/theme-forest/build/libs/arqueo-theme-forest.jar
 ```
 
-Copy the JAR into the [plugins folder](Plugins#where-plugins-live), approve it in *Settings → Plugins*, restart.
+Copy the JAR into the [plugins folder](Plugins#where-plugins-live), approve it in *Settings → Plugins* (press *Look again* if Arqueo was already running).
 To experiment without touching your real data, use a [test database](Plugins-Testing-And-Debugging#a-safe-place-to-try-it).
 
 ## A guided tour of `example`
